@@ -13,9 +13,9 @@ Kickall |  |
 Mixer |  |
 Morphader |  |
 MotionMTR |  |
-Mex (expander) | not yet supported  |
-Muxlicer | not yet supported  |
-Noise Plethora | |
+Mex (expander) | not yet supported  | Depends on Muxlicer working
+Muxlicer | not yet supported  | Does some things with showing/hiding jacks which we can't do on MetaModule
+Noise Plethora | not yet supported | Complicated to compile!
 Percall | |
 Pony VCO | |
 Rampage |  |
