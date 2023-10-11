@@ -4,4 +4,4 @@ Welcome to the metamodule wiki!
 
 * 4ms (TBC)
 * Audible Instruments (TBC)
-* [Befaco](../Befaco-modules-compatibility)
+* [[Befaco|Befaco-modules-compatibility]]
