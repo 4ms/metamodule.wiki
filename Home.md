@@ -1,4 +1,4 @@
-Welcome to the metamodule wiki!
+Welcome to the MetaModule wiki!
 
 ## Module porting status
 
