@@ -7,7 +7,7 @@ Burst | |
 ChannelStrip |  |
 Chopping Kinky | |
 Dual Atenuverter |  |
-EvenVCO |  |
+EvenVCO | | CPU load reaches > 100% at high frequencies |
 Hexmix VCA |  |
 Kickall |  |
 Mixer |  |
