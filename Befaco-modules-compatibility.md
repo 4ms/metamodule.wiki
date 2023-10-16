@@ -22,7 +22,7 @@ Rampage |  |
 Sampling Modulator | |
 Slew Limiter |  |
 Spring Reverb |  |
-Stereo Strip | |
+Stereo Strip | Mapping to Stereostrip volume knob on VCV, gets mapped to the mutes switch on hardware (reported by Manu, not confirmed) |
 STMix | |
 VC ADSR |  |
 
