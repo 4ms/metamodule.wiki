@@ -22,7 +22,7 @@ Rampage |  |
 Sampling Modulator | |
 Slew Limiter |  |
 Spring Reverb |  |
-Stereo Strip | | Mappings are out of order |
+Stereo Strip | | |
 STMix | |
 VC ADSR |  |
 
