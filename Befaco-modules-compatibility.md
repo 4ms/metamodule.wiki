@@ -7,7 +7,7 @@ Burst | |
 ChannelStrip |  |
 Chopping Kinky | |
 Dual Atenuverter |  |
-EvenVCO | | CPU load reaches > 100% at high frequencies (MinBlepGenerator::insertDiscontinuity() is taking most of the time) |
+EvenVCO | |  |
 Hexmix VCA |  |
 Kickall |  |
 Mixer |  |
