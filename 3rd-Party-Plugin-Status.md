@@ -2,12 +2,15 @@ This refers to the `dynamic_loader` branch.
 
 # Potential brands (not all these listed below have been contacted, or given permission, these are just possible ideas):
 
-### Actively being looked into or worked on:
+### Mostly/fully ported:
 
 - Bogaudio: Ported. >90% of modules work as a plugin. Author is in support of plugin and has access to SDK. License: GPLv3, artwork: CC BY-SA 
+- NANO Modular: Ported 100%. Mabye needs better low-res graphics and text names for jacks. Author has been given SDK. License ??
+
+### Actively being looked into or worked on:
+
 - Vult: Author has been given the SDK. License?
-- Prok Modular: Author has been given the SDK. License: not open source(?)
-- NANO Modular: Ported. Compiles and runs 100%. Author has been given SDK. License ??
+- Prok Modular: Author has been given the SDK. License: not open source (or maybe GPL?)
 - Stellare Modules: Authors have been given the SDK. License: not open source
 - Impromptu: Preliminary tests for building underway. Author has not been contacted yet. code: GPLv3, name: not for use, artwork: CC BY-NC
 - Surge XT: Difficult to port directly (lots of dynamic widgets). Possible to use config data to generate CoreModules. License: GPLv3. Artwork: ?. Name: ?
