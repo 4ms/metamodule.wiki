@@ -7,3 +7,7 @@ Welcome to the MetaModule wiki!
 * [[Befaco|Befaco-modules-compatibility]]
 * [[HetrickCV|HetrickCV-modules-compatibility]]
 * [[NLC|NLC-modules-compatibility]]
+
+## Plugin status:
+
+* [[3rd-Party-Plugin-Status]]
