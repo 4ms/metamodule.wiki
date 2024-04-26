@@ -4,7 +4,7 @@ This refers to the `dynamic_loader` branch.
 
 ### Actively being looked into or worked on:
 
-- Bogaudio: Ported. >90% of modules work as a plugin. code: GPLv3, artwork: CC BY-SA 
+- Bogaudio: Ported. >90% of modules work as a plugin. Author is in support of plugin and has access to SDK. License: GPLv3, artwork: CC BY-SA 
 - Vult: Author has been given the SDK. License?
 - Prok Modular: Author has been given the SDK. License: not open source(?)
 - NANO Modular: Ported. Compiles and runs 100%. Author has been given SDK. License ??
