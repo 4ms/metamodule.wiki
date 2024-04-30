@@ -16,7 +16,7 @@ This refers to the `dynamic_loader` branch.
 - Impromptu: Preliminary tests for building underway. Author has not been contacted yet. code: GPLv3, name: not for use, artwork: CC BY-NC
 - Surge XT: Difficult to port directly (lots of dynamic widgets). Possible to use config data to generate CoreModules. License: GPLv3. Artwork: ?. Name: ?
 
-(below is edited from [comment by metrick](https://github.com/4ms/metamodule/pull/237#issuecomment-2049770185))
+(below is edited from [comment by mhetrick](https://github.com/4ms/metamodule/pull/237#issuecomment-2049770185))
 
 ### Easy picks:
 
