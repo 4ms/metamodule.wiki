@@ -5,11 +5,12 @@ This refers to the `dynamic_loader` branch.
 ### Mostly/fully ported:
 
 - Bogaudio: Ported. >90% of modules work as a plugin. Author is in support of plugin and has access to SDK. License: GPLv3, artwork: CC BY-SA 
-- NANO Modular: Ported 100%. Mabye needs better low-res graphics and text names for jacks. Author has been given SDK. License ??
+- NANO Modular: Ported 100%. Maybe needs better low-res graphics and text names for jacks. Author has been given SDK. License ??
+- Geodesics: Ported 100%. Not all modules are fully tested, but all run. License: GPLv3, Name and logo may not be used. Artwork: CC-BY-NC-SA (non-commerical)
+- Valley: Ported Plateau, Topograph, and uGraph. Author not contacted. License: GPLv3. Name/logo/artwork license not specified.
 
 ### Actively being looked into or worked on:
 
-- Valley: Ported Plateau. Author not contacted. WIP other modules. License:
 - Vult: Author has been given the SDK. License?
 - Prok Modular: Author has been given the SDK. License: not open source (or maybe GPL?)
 - Stellare Modules: Authors have been given the SDK. License: not open source
