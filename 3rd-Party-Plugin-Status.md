@@ -10,7 +10,7 @@ This refers to the `dynamic_loader` branch.
 | NANO Modular| 100% | Y, supportive| Y | ??TBD | | | Maybe needs better low-res graphics and text names for jacks.|
 | Geodesics| 100% (not all features tested) | | | GPLv3 | CC-BY-NC-SA | Cannot use ||
 | Valley | Plateau, Topograph, uGraph | Y, supportive || GPLv3 | not specified | not specified ||
-| ChowDSP | >50% modules | | | GPLv3 | not specified | not specified | |
+| ChowDSP | all but FDN, RNN, and Chorus | | | GPLv3 | not specified | not specified | ChowTape works but uses >93% processor|
 
 
 ### Actively being looked into or worked on:
@@ -32,7 +32,7 @@ This refers to the `dynamic_loader` branch.
 - Venom. A newer collection of very useful modules with hardware-like interfaces. Rhythm Explorer in particular is very cool.
 - Prism. A port of SMR but with an interface that's more ideal for VCV (and potentially, the MM).
 - Sapphire. Super cool collection of physical modeling and chaos. Don was the one who modeled the Sloth for the NLC collection.
-- [ ] chowdsp. Jatin Chowdhury's collection of analog-modeled effects. The ChowTape effects would be a lot of fun to have in a hardware rack.
+- [x] chowdsp. Jatin Chowdhury's collection of analog-modeled effects. The ChowTape effects would be a lot of fun to have in a hardware rack.
 
 ### Excellent modules, but potentially dicey interface porting:
 
