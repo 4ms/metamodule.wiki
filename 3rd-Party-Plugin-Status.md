@@ -4,10 +4,14 @@ This refers to the `dynamic_loader` branch.
 
 ### Mostly/fully ported:
 
-- Bogaudio: Ported. >90% of modules work as a plugin. Author is in support of plugin and has access to SDK. License: GPLv3, artwork: CC BY-SA 
-- NANO Modular: Ported 100%. Maybe needs better low-res graphics and text names for jacks. Author has been given SDK. License ??
-- Geodesics: Ported 100%. Not all modules are fully tested, but all run. License: GPLv3, Name and logo may not be used. Artwork: CC-BY-NC-SA (non-commerical)
-- Valley: Ported Plateau, Topograph, and uGraph. Author not contacted. License: GPLv3. Name/logo/artwork license not specified.
+| Brand | Ported? | Author contacted? | Author has SDK access? | License | Art License | Name License | Notes |
+| ----- | ------- | ----------------- | ---------------------- | ------- | ----------- | ------------ |-------|
+| Bogaudio| >90% | Yes, supportive | Y | GPLv3 | CC BY-SA |||
+| NANO Modular| 100% | Y, supportive| Y | ??TBD | | | Maybe needs better low-res graphics and text names for jacks.|
+| Geodesics| 100% (not all features tested) | | | GPLv3 | CC-BY-NC-SA | Cannot use ||
+| Valley | Plateau, Topograph, uGraph | Y, supportive || GPLv3 | not specified | not specified ||
+| ChowDSP | >50% modules | | | GPLv3 | not specified | not specified | |
+
 
 ### Actively being looked into or worked on:
 
@@ -21,14 +25,14 @@ This refers to the `dynamic_loader` branch.
 
 ### Easy picks:
 
-- Valley. Plateau is the most popular reverb in Rack. uGraph and Topograph add Mutable's Grids. Everything in here is top-notch.
+- [X] Valley. Plateau is the most popular reverb in Rack. uGraph and Topograph add Mutable's Grids. Everything in here is top-notch.
 - Airwindows. Over 100 great quality open-source plugins put into a single effects module.
 - Count Modula. Another huge, all-encompassing collection like Bogaudio. Adam also makes "Lunetta," which as you might imagine is a large collection of CMOS-simulation modules.
-- Geodesics. Very popular collection of experimental sequencers, mixers, and oscillators.
+- [X] Geodesics. Very popular collection of experimental sequencers, mixers, and oscillators.
 - Venom. A newer collection of very useful modules with hardware-like interfaces. Rhythm Explorer in particular is very cool.
 - Prism. A port of SMR but with an interface that's more ideal for VCV (and potentially, the MM).
 - Sapphire. Super cool collection of physical modeling and chaos. Don was the one who modeled the Sloth for the NLC collection.
-- chowdsp. Jatin Chowdhury's collection of analog-modeled effects. The ChowTape effects would be a lot of fun to have in a hardware rack.
+- [ ] chowdsp. Jatin Chowdhury's collection of analog-modeled effects. The ChowTape effects would be a lot of fun to have in a hardware rack.
 
 ### Excellent modules, but potentially dicey interface porting:
 
