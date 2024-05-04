@@ -9,7 +9,7 @@ This refers to the `dynamic_loader` branch.
 | Bogaudio| >90% | Yes, supportive | Y | GPLv3 | CC BY-SA |||
 | NANO Modular| 100% | Y, supportive| Y | ??TBD | | | Maybe needs better low-res graphics and text names for jacks.|
 | Geodesics| 100% (not all features tested) | | | GPLv3 | CC-BY-NC-SA | Cannot use ||
-| Valley | Plateau, Topograph, uGraph | Y, supportive || GPLv3 | not specified | not specified ||
+| Valley | all but Dexter and Terrorform | Y, supportive || GPLv3 | not specified | not specified ||
 | ChowDSP | all but FDN, RNN, and Chorus | | | GPLv3 | not specified | not specified | ChowTape works but uses >93% processor|
 
 
