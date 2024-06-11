@@ -1,5 +1,3 @@
-This refers to the `dynamic_loader` branch.
-
 # Potential brands (not all these listed below have been contacted, or given permission, these are just possible ideas):
 
 ### Mostly/fully ported:
@@ -13,7 +11,7 @@ This refers to the `dynamic_loader` branch.
 | ChowDSP | all but FDN, RNN, and Chorus | Y, supportive| | GPLv3 | not specified | not specified | ChowTape works but uses >93% processor|
 | Geodesics | Yes | Y, supportive| | GPLv3 | in discussion | in discussion | |
 | Kocmoc | Yes | Y, supportive| | GPLv3 | OK | OK | |
-| Stellare Modular | Yes | Yes, authors are porting| | source code not open | | in | Turing machine: free, CreativeSuite: ?|
+| Stellare Modular | Yes | Yes, supportive | Yes, authors are porting| | source code not open | | in | Turing machine: free, CreativeSuite: ?|
 | Venom | < 10%  | No | | GPLv3 | | | |
 | Impromptu | < 10%  | No | | GPLv3 | CC BY-NC | Not for use | |
 
