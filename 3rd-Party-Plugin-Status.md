@@ -11,15 +11,22 @@ This refers to the `dynamic_loader` branch.
 | Geodesics| 100% (not all features tested) | | | GPLv3 | CC-BY-NC-SA | Cannot use ||
 | Valley | all but Dexter and Terrorform | Y, supportive || GPLv3 | not specified | not specified ||
 | ChowDSP | all but FDN, RNN, and Chorus | Y, supportive| | GPLv3 | not specified | not specified | ChowTape works but uses >93% processor|
-
+| Geodesics | Yes | Y, supportive| | GPLv3 | in discussion | in discussion | |
+| Kocmoc | Yes | Y, supportive| | GPLv3 | OK | OK | |
+| Stellare Modular | Yes | Yes, authors are porting| | source code not open | | in | Turing machine: free, CreativeSuite: ?|
+| Venom | < 10%  | No | | GPLv3 | | | |
+| Impromptu | < 10%  | No | | GPLv3 | CC BY-NC | Not for use | |
 
 ### Actively being looked into or worked on:
 
 - Vult: Author has been given the SDK. License?
 - Prok Modular: Author has been given the SDK. License: not open source (or maybe GPL?)
-- Stellare Modules: Authors have been given the SDK. License: not open source
-- Impromptu: Preliminary tests for building underway. Author has not been contacted yet. code: GPLv3, name: not for use, artwork: CC BY-NC
 - Surge XT: Difficult to port directly (lots of dynamic widgets). Possible to use config data to generate CoreModules. License: GPLv3. Artwork: ?. Name: ?
+- Rack Fundamental (Core)
+- Sapphire
+- Prism
+- Count Modula
+- BaconMusic
 
 (below is edited from [comment by mhetrick](https://github.com/4ms/metamodule/pull/237#issuecomment-2049770185))
 
@@ -27,11 +34,11 @@ This refers to the `dynamic_loader` branch.
 
 - [X] Valley. Plateau is the most popular reverb in Rack. uGraph and Topograph add Mutable's Grids. Everything in here is top-notch.
 - Airwindows. Over 100 great quality open-source plugins put into a single effects module.
-- Count Modula. Another huge, all-encompassing collection like Bogaudio. Adam also makes "Lunetta," which as you might imagine is a large collection of CMOS-simulation modules.
+- [ ] Count Modula. Another huge, all-encompassing collection like Bogaudio. Adam also makes "Lunetta," which as you might imagine is a large collection of CMOS-simulation modules.
 - [X] Geodesics. Very popular collection of experimental sequencers, mixers, and oscillators.
-- Venom. A newer collection of very useful modules with hardware-like interfaces. Rhythm Explorer in particular is very cool.
-- Prism. A port of SMR but with an interface that's more ideal for VCV (and potentially, the MM).
-- Sapphire. Super cool collection of physical modeling and chaos. Don was the one who modeled the Sloth for the NLC collection.
+- [ ] Venom. A newer collection of very useful modules with hardware-like interfaces. Rhythm Explorer in particular is very cool.
+- [ ] Prism. A port of SMR but with an interface that's more ideal for VCV (and potentially, the MM).
+- [ ] Sapphire. Super cool collection of physical modeling and chaos. Don was the one who modeled the Sloth for the NLC collection.
 - [x] chowdsp. Jatin Chowdhury's collection of analog-modeled effects. The ChowTape effects would be a lot of fun to have in a hardware rack.
 
 ### Excellent modules, but potentially dicey interface porting:
