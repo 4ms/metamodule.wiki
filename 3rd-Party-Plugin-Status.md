@@ -14,9 +14,10 @@
 | Stellare Modular | Yes | Yes, supportive | Yes, authors are porting| | source code not open | | in | Turing machine: free, CreativeSuite: ?|
 | Venom | >90%  | No | | GPLv3 | | | |
 | Impromptu | < 25%  | No | | GPLv3 | CC BY-NC | Not for use | |
-| BaconMusic | ~6 modules, no artwork  | No | - | GPLv3 | not specified | not specified | artwork is dyn. generated, needs PNGs |
+| BaconMusic | < 50%, no artwork  | No | - | GPLv3 | not specified | not specified | artwork is dyn. generated, needs PNGs |
 | Count Modula | 100%? (not all modules tested)  | No | - | GPLv3 | not specified | not specified | |
 | Rack Fundamental (Core) | > 90%  | Yes | Y | GPLv3 | art not allowed | not allowed | needs original PNGs. Needs libsamplerate for VCO2 and LFO2 |
+| Orange Line | 100%  | Yes | Y | GPLv3 | not specified | not specified |  |
 
 ### Actively being looked into or worked on:
 
