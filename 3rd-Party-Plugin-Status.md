@@ -12,19 +12,19 @@
 | Geodesics | Yes | Y, supportive| | GPLv3 | in discussion | in discussion | |
 | Kocmoc | Yes | Y, supportive| | GPLv3 | OK | OK | |
 | Stellare Modular | Yes | Yes, supportive | Yes, authors are porting| | source code not open | | in | Turing machine: free, CreativeSuite: ?|
-| Venom | < 10%  | No | | GPLv3 | | | |
-| Impromptu | < 10%  | No | | GPLv3 | CC BY-NC | Not for use | |
+| Venom | >90%  | No | | GPLv3 | | | |
+| Impromptu | < 25%  | No | | GPLv3 | CC BY-NC | Not for use | |
+| BaconMusic | ~6 modules, no artwork  | No | - | GPLv3 | not specified | not specified | artwork is dyn. generated, needs PNGs |
 | Count Modula | 100%? (not all modules tested)  | No | - | GPLv3 | not specified | not specified | |
+| Rack Fundamental (Core) | > 90%  | Yes | Y | GPLv3 | art not allowed | not allowed | needs original PNGs. Needs libsamplerate for VCO2 and LFO2 |
 
 ### Actively being looked into or worked on:
 
 - Vult: Author has been given the SDK. License?
 - Prok Modular: Author has been given the SDK. License: not open source (or maybe GPL?)
 - Surge XT: Difficult to port directly (lots of dynamic widgets). Possible to use config data to generate CoreModules. License: GPLv3. Artwork: ?. Name: ?
-- Rack Fundamental (Core)
 - Sapphire: component positions are dynamically read from SVG files. Need a static solution.
 - Prism: WIP
-- BaconMusic
 
 (below is edited from [comment by mhetrick](https://github.com/4ms/metamodule/pull/237#issuecomment-2049770185))
 
