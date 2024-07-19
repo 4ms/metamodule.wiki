@@ -26,19 +26,20 @@
 - Surge XT: Difficult to port directly (lots of dynamic widgets). Possible to use config data to generate CoreModules. License: GPLv3. Artwork: ?. Name: ?
 - Sapphire: component positions are dynamically read from SVG files. Need a static solution.
 - Prism: WIP
+- Airwindows: VCV plugin is one module with dynamic content. airwin2rack provides a static library we could use to build a plugin of individual modules (similar to 4ms VCV plugin). Then the MM Hub would need to perform a special-case transformation of the AirWindows module into what module its dataToJson says is selected.
 
 (below is edited from [comment by mhetrick](https://github.com/4ms/metamodule/pull/237#issuecomment-2049770185))
 
 ### Easy picks:
 
-- [X] Valley. Plateau is the most popular reverb in Rack. uGraph and Topograph add Mutable's Grids. Everything in here is top-notch.
+- Valley. Plateau is the most popular reverb in Rack. uGraph and Topograph add Mutable's Grids. Everything in here is top-notch.
 - Airwindows. Over 100 great quality open-source plugins put into a single effects module.
-- [ ] Count Modula. Another huge, all-encompassing collection like Bogaudio. Adam also makes "Lunetta," which as you might imagine is a large collection of CMOS-simulation modules.
-- [X] Geodesics. Very popular collection of experimental sequencers, mixers, and oscillators.
-- [ ] Venom. A newer collection of very useful modules with hardware-like interfaces. Rhythm Explorer in particular is very cool.
-- [ ] Prism. A port of SMR but with an interface that's more ideal for VCV (and potentially, the MM).
-- [ ] Sapphire. Super cool collection of physical modeling and chaos. Don was the one who modeled the Sloth for the NLC collection.
-- [x] chowdsp. Jatin Chowdhury's collection of analog-modeled effects. The ChowTape effects would be a lot of fun to have in a hardware rack.
+- Count Modula. Another huge, all-encompassing collection like Bogaudio. Adam also makes "Lunetta," which as you might imagine is a large collection of CMOS-simulation modules.
+- Geodesics. Very popular collection of experimental sequencers, mixers, and oscillators.
+- Venom. A newer collection of very useful modules with hardware-like interfaces. Rhythm Explorer in particular is very cool.
+- Prism. A port of SMR but with an interface that's more ideal for VCV (and potentially, the MM).
+- Sapphire. Super cool collection of physical modeling and chaos. Don was the one who modeled the Sloth for the NLC collection.
+- chowdsp. Jatin Chowdhury's collection of analog-modeled effects. The ChowTape effects would be a lot of fun to have in a hardware rack.
 
 ### Excellent modules, but potentially dicey interface porting:
 
