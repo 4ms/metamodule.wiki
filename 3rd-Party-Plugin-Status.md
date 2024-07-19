@@ -14,6 +14,7 @@
 | Stellare Modular | Yes | Yes, supportive | Yes, authors are porting| | source code not open | | in | Turing machine: free, CreativeSuite: ?|
 | Venom | < 10%  | No | | GPLv3 | | | |
 | Impromptu | < 10%  | No | | GPLv3 | CC BY-NC | Not for use | |
+| Count Modula | 100%? (not all modules tested)  | No | - | GPLv3 | not specified | not specified | |
 
 ### Actively being looked into or worked on:
 
@@ -21,9 +22,8 @@
 - Prok Modular: Author has been given the SDK. License: not open source (or maybe GPL?)
 - Surge XT: Difficult to port directly (lots of dynamic widgets). Possible to use config data to generate CoreModules. License: GPLv3. Artwork: ?. Name: ?
 - Rack Fundamental (Core)
-- Sapphire
-- Prism
-- Count Modula
+- Sapphire: component positions are dynamically read from SVG files. Need a static solution.
+- Prism: WIP
 - BaconMusic
 
 (below is edited from [comment by mhetrick](https://github.com/4ms/metamodule/pull/237#issuecomment-2049770185))
