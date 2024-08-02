@@ -18,7 +18,7 @@
 | Count Modula | 100% (not all modules tested)  | Yes, supportive | Y | GPLv3 | Author grants permission to include PNG art: provided "the layout is unmodified and the distribution retains the current non-derivative license." | see Art License | Led button used in multiple modules is off regardless of state |
 | Rack Fundamental (Core) | > 90%  | Yes | Y | GPLv3 | art not allowed | not allowed | needs original PNGs. Needs libsamplerate for VCO2 and LFO2 |
 | Orange Line | 100%  | Yes ( << is this true?) | Y | GPLv3 | not specified | not specified |  |
-| Airwindows | 100%  | Yes, supportive | Y | GPLv3 | Original art used | OK | Can merge into upstream airwin2rack repo |
+| Airwindows | 100%  | Yes, supportive | Y | GPLv3 | Original art used | OK | Can merge into upstream airwin2rack repo. TODO: Modify VCV hub to perform a special-case transformation of the AirWindows module into what module its dataToJson says is selected |
 
 ### Actively being looked into or worked on:
 
@@ -27,7 +27,6 @@
 - Surge XT: Difficult to port directly (lots of dynamic widgets). Possible to use config data to generate CoreModules. License: GPLv3. Artwork: ?. Name: ?
 - Sapphire: component positions are dynamically read from SVG files. Need a static solution.
 - Prism: WIP
-- Airwindows: VCV plugin is one module with dynamic content. airwin2rack provides a static library we could use to build a plugin of individual modules (similar to 4ms VCV plugin). Then the MM Hub would need to perform a special-case transformation of the AirWindows module into what module its dataToJson says is selected.
 
 (below is edited from [comment by mhetrick](https://github.com/4ms/metamodule/pull/237#issuecomment-2049770185))
 
