@@ -17,7 +17,8 @@
 | BaconMusic | < 50%, no artwork  | No | - | GPLv3 | not specified | not specified | artwork is dyn. generated, needs PNGs |
 | Count Modula | 100% (not all modules tested)  | Yes, supportive | Y | GPLv3 | Author grants permission to include PNG art: provided "the layout is unmodified and the distribution retains the current non-derivative license." | see Art License | Led button used in multiple modules is off regardless of state |
 | Rack Fundamental (Core) | > 90%  | Yes | Y | GPLv3 | art not allowed | not allowed | needs original PNGs. Needs libsamplerate for VCO2 and LFO2 |
-| Orange Line | 100%  | Yes | Y | GPLv3 | not specified | not specified |  |
+| Orange Line | 100%  | Yes ( << is this true?) | Y | GPLv3 | not specified | not specified |  |
+| Airwindows | 100%  | Yes, supportive | Y | GPLv3 | Original art used | OK | Can merge into upstream airwin2rack repo |
 
 ### Actively being looked into or worked on:
 
