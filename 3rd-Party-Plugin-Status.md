@@ -27,6 +27,8 @@
 - Surge XT: Difficult to port directly (lots of dynamic widgets). Possible to use config data to generate CoreModules. License: GPLv3. Artwork: ?. Name: ?
 - Sapphire: component positions are dynamically read from SVG files. Need a static solution.
 - Prism: WIP
+- https://github.com/almostEric/FrozenWasteland
+- https://github.com/almostEric/Frequency-Domain
 
 (below is edited from [comment by mhetrick](https://github.com/4ms/metamodule/pull/237#issuecomment-2049770185))
 
