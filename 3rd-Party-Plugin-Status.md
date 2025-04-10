@@ -6,16 +6,17 @@
 | ----- | ------- | -------- | ----------- | ------------ |-------|
 | Impromptu | < 25%  | GPLv3 | CC BY-NC | Not for use | |
 | BaconMusic | < 50%, no artwork  | GPLv3 | not specified | not specified | artwork is dyn. generated, needs PNGs |
-| SickoCV | All except Samplers | GPLv3 | | |  (filesystem access needed) |
+| Prism | 100%, but needs optimizations | MIT(?) | | | Author has collaborated |
+| Frozen Wasteland | | Author gave permission | | | |
+| Frequency-Domain | | Author gave permission | | | |
+| SurgeXT | | GPLv3 | ? | ? | Use config data to generate CoreModules |
 
-### Actively being looked into or worked on:
+
+### Actively being looked into or worked on by others:
 
 - Vult: Author has been given the SDK. License?
 - Prok Modular: Author has been given the SDK. License: not open source (or maybe GPL?)
-- Surge XT: Difficult to port directly (lots of dynamic widgets). Possible to use config data to generate CoreModules. License: GPLv3. Artwork: ?. Name: ?
-- Prism: WIP
-- Frozen Wasteland (author has given permission)
-- Frequency-Domain (author has given permission)
+
 
 
 ### Possible plugins to look into:
@@ -32,10 +33,8 @@
 
 - ALM Busy Circuits. Probably unlikely to get MFX or Pam's Pro on MM, but it would be cool to have their free collection (Pip Slope, Mega-Tang, Beast's Chalkboard, etc.)
 - Alright Devices. Three very, very good effects.
-- Bastl. Currently just the Kompas.
 - Erica Synths. Pico Drums in particular would be awesome on the MM.
 - Grayscale. Supercell in particular would be a better interface for Clouds on the MM since everything is directly accessible.
 - Instruo. Very unlikely since all of these are actively manufactured and the VCV collection hasn't been updated for ARM.
 - Jasmine and Olive Trees
-- RebelTech
-- Starling Via
+
