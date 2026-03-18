@@ -4,12 +4,11 @@
 
 | Brand | Ported? |  License | Art License | Name License | Notes |
 | ----- | ------- | -------- | ----------- | ------------ |-------|
-| Impromptu | < 25%  | GPLv3 | CC BY-NC | Not for use | |
 | BaconMusic | < 50%, no artwork  | GPLv3 | not specified | not specified | artwork is dyn. generated, needs PNGs |
 | Prism | 100%, but needs optimizations | MIT(?) | | | Author has collaborated |
 | Frozen Wasteland | | Author gave permission | | | |
 | Frequency-Domain | | Author gave permission | | | |
-| SurgeXT | | GPLv3 | ? | ? | Use config data to generate CoreModules |
+| SurgeXT | | GPLv3 | ? | ? | Project dependencies prohibit an easy conversion. Needs major refactoring to port. |
 
 
 ### Actively being looked into or worked on by others:
